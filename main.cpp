@@ -9,7 +9,7 @@ int b = 15;
 // Sistem matematika pertambahan
 cout << a + b;
 
-// Penambahan sistem Perkalian
-cout << a * b;
+// Sistem pengurangan
+cout << a - b;
 
 }
