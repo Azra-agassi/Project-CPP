@@ -6,4 +6,7 @@ int main() {
 int a = 10;
 int b = 15;
 
+// Sistem matematika pertambahan
+cout << a + b;
+
 }
